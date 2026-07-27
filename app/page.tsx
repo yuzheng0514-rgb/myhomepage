@@ -7,24 +7,6 @@ export const metadata: Metadata = {
     "Academic homepage of Yuzheng Dong, a Ph.D. student at Renmin University of China, working on optimal transport, data subsampling, and time series.",
 };
 
-const researchTopics = [
-  {
-    title: "Optimal transport and statistical learning",
-    description:
-      "Geometry-aware methods for comparing distributions, statistical inference, and data analysis.",
-  },
-  {
-    title: "Data subsampling for scalable inference",
-    description:
-      "Representative subset selection that reduces computational cost while retaining statistical information.",
-  },
-  {
-    title: "Time-series modeling and inference",
-    description:
-      "Reliable statistical methods for temporally dependent, dynamically changing, and distribution-shifting data.",
-  },
-];
-
 export default function Home() {
   return (
     <div className="site-page">
@@ -35,7 +17,8 @@ export default function Home() {
           </a>
           <div className="nav-links">
             <a href="#about">about</a>
-            <a href="#research">research</a>
+            <a href="#publications">publications</a>
+            <a href="#news">news</a>
             <ThemeToggle />
           </div>
         </nav>
@@ -95,29 +78,9 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="research" className="content-section">
-          <h2 className="section-title">research</h2>
-          <p className="section-intro">
-            My current research agenda centers on three connected themes.
-          </p>
-          <div className="research-list">
-            {researchTopics.map((topic, index) => (
-              <article className="research-row" key={topic.title}>
-                <div className="topic-index">0{index + 1}</div>
-                <div className="topic-body">
-                  <h3>{topic.title}</h3>
-                  <p>{topic.description}</p>
-                </div>
-              </article>
-            ))}
-          </div>
-          <div className="publication-note">
-            <span className="status-badge">In progress</span>
-            <div>
-              <strong>Publications and preprints</strong>
-              <p>Research outputs will be listed here as they become publicly available.</p>
-            </div>
-          </div>
+        <section id="publications" className="content-section">
+          <h2 className="section-title">publications</h2>
+          <p className="empty-note">Publications will be listed here as they become available.</p>
         </section>
 
         <section id="news" className="content-section">
