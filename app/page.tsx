@@ -88,6 +88,7 @@ export default function Home() {
             <h2>Links</h2>
             <ul className="link-list">
               <li>Email: <a href="mailto:dongyz0514@ruc.edu.cn"><code>dongyz0514 at ruc dot edu dot cn</code></a></li>
+              <li>ORCID: <a href="https://orcid.org/0000-0003-1947-5893" target="_blank" rel="me noreferrer"><code>0000-0003-1947-5893</code></a></li>
               <li>Affiliation: <a href="https://isbd.ruc.edu.cn/" target="_blank" rel="noreferrer">Institute of Statistics and Big Data, RUC</a></li>
               <li>Location: Beijing, China</li>
             </ul>
