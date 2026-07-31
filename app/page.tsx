@@ -17,8 +17,8 @@ export default function Home() {
           </a>
           <div className="nav-links">
             <a href="#about">about</a>
-            <a href="#publications">publications</a>
-            <a href="#news">news</a>
+            <a href="#publications">Publications</a>
+            <a href="#news">News</a>
             <ThemeToggle />
           </div>
         </nav>
@@ -79,12 +79,12 @@ export default function Home() {
         </section>
 
         <section id="publications" className="content-section">
-          <h2 className="section-title">publications</h2>
+          <h2 className="section-title">Publications</h2>
           <p className="empty-note">Publications will be listed here as they become available.</p>
         </section>
 
         <section id="news" className="content-section">
-          <h2 className="section-title">news</h2>
+          <h2 className="section-title">News</h2>
           <div className="news-table">
             <div className="news-row">
               <time>Jul, 2026</time>
