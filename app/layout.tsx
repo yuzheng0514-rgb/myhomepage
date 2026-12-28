@@ -1,30 +1,27 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import "@fontsource/allura/latin-400.css";
+import "@fontsource-variable/lora";
+import "@fontsource-variable/source-sans-3";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: {
-    default: "Yuzheng Dong",
-    template: "%s · Yuzheng Dong",
-  },
+  title: "Yuzheng Dong",
   description:
     "Academic homepage of Yuzheng Dong, a Ph.D. student at Renmin University of China working on optimal transport, data subsampling, and time series.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>{children}</body>
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: `
+          try {
+            const theme = localStorage.getItem('theme');
+            if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
+          } catch {}
+        ` }} />
+      </head>
+      <body>{children}</body>
     </html>
   );
 }
